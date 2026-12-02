@@ -1,0 +1,12 @@
+# Added by auto-git-pipeline
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.auto_git_pipeline_history.json
